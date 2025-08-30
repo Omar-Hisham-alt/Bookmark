@@ -1,0 +1,76 @@
+body {
+    font-family: "PT Sans Caption", sans-serif;
+}
+
+#bookmark {
+    background-color: #F7ECDE;
+    min-height: 100vh;
+    ::selection {
+        background-color: #FEC260;
+    }
+}
+
+#bookmark .container .header h1 {
+    color: #352e28;
+    font-size: 3.125rem;
+    font-weight: 500;
+    line-height: 3.75rem;
+    font-family: "Pacifico", cursive;
+
+    margin-bottom: .5rem;
+    padding: .5rem 0;
+    position: relative;
+    z-index: 1;
+    width: fit-content;
+    margin: auto;
+}
+
+#bookmark .container .header h1::before {
+    content: '';
+
+    width: 100%;
+    height: 25%;
+    background-color: rgb(254, 194, 96);
+
+    position: absolute;
+    left: 0;
+    bottom: .625rem;
+    z-index: -1;
+
+    transition: height 350ms;
+}
+
+#bookmark .container .header h1:hover::before {
+    height: 50%;
+}
+
+#bookmark .container .body {
+    border-top: .125rem dotted rgb(53, 46, 40);
+    border-bottom: .125rem dotted rgb(53, 46, 40);
+
+    ::selection {
+        background-color: rgb(254, 194, 96);
+        color: #000;
+    }
+}
+
+#bookmark .container .body .title h2 {
+    font-size: 1.5625rem;
+    font-weight: 500;
+    line-height: 1.875rem;
+    font-family: "Righteous", sans-serif;
+    
+    background-image: linear-gradient(to right, rgb(60, 165, 92), rgb(181, 172, 73));
+    background-clip: text;
+    color: transparent;
+}
+
+.form-control:focus {
+    border-color: #d99c39;
+    box-shadow: 0 0 0 0.25rem #fec26055;
+}
+
+#bookmark .container .footer table tbody tr td button a {
+    color: #fff;
+    text-decoration: none;
+}
